@@ -1,6 +1,6 @@
 # Kamal Bramwell
 
-**Senior Mobile Engineer & Software Architect**  
+**Staff Mobile Engineer & Software Architect**  
 Specializing in Kotlin Multiplatform, modern declarative UI (Compose Multiplatform / Jetpack Compose), and clean architecture.
 
 🌐 **Portfolio & Case Studies:** [kamalbramwell.com](https://kamalbramwell.com)  
