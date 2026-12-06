@@ -22,6 +22,6 @@ Specializing in Kotlin Multiplatform, modern declarative UI (Compose Multiplatfo
 ---
 
 ### 🏛️ Systems & Architecture Case Studies
-- **Fyeo:** Zero-dependency end-to-end encrypted messaging engine powering **5,000+ installs**. Demonstrates decentralized cryptographic protocol design and high-security state machines with Compose and Kotlin Multiplatform.
-- **Spaces:** Production cross-platform social networking architecture built with Compose Multiplatform and Firebase. Serves as a full-stack blueprint for real-time relational feeds, graph data structures, and edge-distributed state.
+- **Fyeo** ([Google Play](https://play.google.com/store/apps/details?id=net.genesiscomp.messenger)): Zero-dependency end-to-end encrypted messaging engine powering **5,000+ installs**. Demonstrates decentralized cryptographic protocol design and high-security state machines with Compose and Kotlin Multiplatform.
+- **Spaces** ([Google Play](https://play.google.com/store/apps/details?id=com.kambram.barbershop), [App Store](https://apps.apple.com/us/app/spaces-gated-communities/id6789685434)): Production cross-platform social networking architecture built with Compose Multiplatform and Firebase. Serves as a full-stack blueprint for real-time relational feeds, graph data structures, and edge-distributed state.
 - **[kamalbramwell.com](https://kamalbramwell.com):** Deep-dive architecture writeups, mobile engineering philosophy, and design systems.
