@@ -17,7 +17,7 @@ Specializing in Kotlin Multiplatform, modern declarative UI (Compose Multiplatfo
 ---
 
 ### 🚀 Active Project
-- **[Timeline](https://kamalbramwell.com/timeline)** ([Google Play](https://play.google.com/store/apps/details?id=com.kambram.journal), [App Store](https://apps.apple.com/app/timeline-private-microjournal/id6814914091)): "Social media for one"—a private, local-first microjournaling app built with Compose Multiplatform for Android and iOS. Features rich sandboxed multimedia capture (photos, voice notes), biometric obscurity shields, and zero-telemetry SQLite persistence.
+- **[Timeline](https://kambram.com/timeline)** ([Google Play](https://play.google.com/store/apps/details?id=com.kambram.journal), [App Store](https://apps.apple.com/app/timeline-private-microjournal/id6814914091)): "Social media for one"—a private, local-first microjournaling app built with Compose Multiplatform for Android and iOS. Features rich sandboxed multimedia capture (photos, voice notes), biometric obscurity shields, and zero-telemetry SQLite persistence.
 
 ---
 
